@@ -1,317 +1,362 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="stylesheet" href="style.css">
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="style.css">
 
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
 
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Michroma&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Michroma&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
 
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@200..800&family=Michroma&family=Science+Gothic:wght@100..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
-	<title>Zirlex</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@200..800&family=Michroma&family=Science+Gothic:wght@100..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+
+        <title>Zirlex</title>
 </head>
+
 <body>
-	
 
-	<script>
-		window.addEventListener("scroll", () => {
-			const scrollTop = document.documentElement.scrollTop;
+        <div class="scroll-progress"></div>
 
-			const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        <script>
+                window.addEventListener("scroll", () => {
+                        const scrollTop = document.documentElement.scrollTop;
 
-			const progress = (scrollTop / scrollHeight) * 100; document.querySelector(".scroll-progress").style.width = progress + "%";
-		});
-	</script>
+                        const scrollHeight =
+                                document.documentElement.scrollHeight -
+                                document.documentElement.clientHeight;
 
-	<div class="first-page">
-		<img class="logo" src="images/ZirlexLogo.jpg" alt="zirlex logo">
-		<h3 class="company-name">ZIRLEX</h3>
+                        const progress = scrollHeight > 0
+                                ? (scrollTop / scrollHeight) * 100
+                                : 0;
+
+                        const progressBar = document.querySelector(".scroll-progress");
 
+                        if (progressBar) {
+                                progressBar.style.width = progress + "%";
+                        }
+                });
+        </script>
 
-		<div class="options">
-		<ul>
-			<li><a href="#home"> Home</a></li>
-			<li><a href="#services">Services</a></li>
-			<li><a href="#about">About</a></li>
-			<li><a href="#contact">Contact</a></li>
-		</ul>
-		</div>
+        <div class="first-page">
 
+                <img class="logo" src="images/ZirlexLogo.jpg" alt="Zirlex logo">
 
-		<div class="get-in-touch">
-			<button><a href="#contact" class="get-in-touch">Get In Touch<i class="fa-solid fa-arrow-right"></i></a></button>
-		</div>
+                <h3 class="company-name">ZIRLEX</h3>
 
-		<h1 class="welcome-to-zirlex">Welcome to ZIRLEX!</h1>
-		<img class="the-coding-img" src="images/coding.jpg">
-		<img class="zirlex3D-logo" src="images/zirlex3D.jpg">
+                <div class="options">
+                        <ul>
+                                <li><a href="#home">Home</a></li>
+                                <li><a href="#services">Services</a></li>
+                                <li><a href="#about">About</a></li>
+                                <li><a href="#contact">Contact</a></li>
+                        </ul>
+                </div>
 
-	</div>
+                <div class="get-in-touch">
+                        <a href="#contact" class="get-in-touch-link">
+                                Get In Touch <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                </div>
 
+                <h1 class="welcome-to-zirlex">Welcome to ZIRLEX!</h1>
 
-	<div id="home" class="home-page">
+                <img class="the-coding-img" src="images/coding.jpg" alt="Coding">
 
-		<div class="excellences">
-			<ul>
-				<li>INNOVATION</li>
-				<li>PERFORMANCE</li>
-				<li>EXCELLENCE</li>
-			</ul>
-		</div>
+                <img class="zirlex3D-logo" src="images/zirlex3D.jpg" alt="Zirlex 3D logo">
 
+        </div>
 
-		<h1 class="titel-h1">BUILD THE<br>FUTUR</h1>
-		<h2 class="titel-h2">WITH ZIRLEX</h2>
 
-		<p class="bio">We craft modern websites, powerful digital solutions, and bring your ideas to life.</p>
+        <div id="home" class="home-page">
 
-		<hr class="hr-home-page">
+                <div class="excellences">
+                        <ul>
+                                <li>INNOVATION</li>
+                                <li>PERFORMANCE</li>
+                                <li>EXCELLENCE</li>
+                        </ul>
+                </div>
 
-		<div class="our-work">
-			<button><a href="https://github.com/Karim-ABT-13" class="explore-our-work">Explore Our Work<i class="fa-solid fa-arrow-right"></i></a></button>
-		</div>
+                <h1 class="titel-h1">BUILD THE<br>FUTUR</h1>
 
-		<img class="background" src="images/ZirlexLogo.jpg">
+                <h2 class="titel-h2">WITH ZIRLEX</h2>
 
-		<div class="icons">
+                <p class="bio">
+                        We craft modern websites, powerful digital solutions, and bring your ideas to life.
+                </p>
 
-			<div class="first">
-				<i class="fa-solid fa-code code-icon">Web Development</i>
-				<h5 class="descrip">Modern & Scalable Websites</h5>
-				<ul>
-					<li>Costume Solutions</li>
-					<li>Full-Stack Developement</li>
-					<li>Responsive Code</li>
-				</ul>
-			</div>
+                <hr class="hr-home-page">
 
+                <div class="our-work">
+                        <button type="button">
+                                <a href="https://github.com/Karim-ABT-13" class="explore-our-work">
+                                        Explore Our Work <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                        </button>
+                </div>
 
-			<div class="second">
-				<i class="fa-solid fa-bolt bolt-icon">Fast Performance</i>
-				<h5 class="descrip">Optimized for Speed</h5>
-				<ul>
-					<li>Lighting Fast</li>
-					<li>SEO Optimized</li>
-					<li>Clean Code</li>
-				</ul>
-			</div>
+                <img class="background" src="images/ZirlexLogo.jpg" alt="Zirlex background">
 
+                <div class="icons">
 
-			<div class="third">
-				<i class="fa-solid fa-gem gem-icon">Premium Design</i>
-				<h5 class="descrip">Aesthentic & Impactful</h5>
-				<ul>
-					<li>UI/UX Focus</li>
-					<li>Creative Branding</li>
-					<li>User-centric</li>
-				</ul>
-			</div>
+                        <div class="first">
+                                <i class="fa-solid fa-code code-icon">Web Development</i>
+                                <h5 class="descrip">Modern & Scalable Websites</h5>
+                                <ul>
+                                        <li>Costume Solutions</li>
+                                        <li>Full-Stack Developement</li>
+                                        <li>Responsive Code</li>
+                                </ul>
+                        </div>
 
-		</div>
+                        <div class="second">
+                                <i class="fa-solid fa-bolt bolt-icon">Fast Performance</i>
+                                <h5 class="descrip">Optimized for Speed</h5>
+                                <ul>
+                                        <li>Lighting Fast</li>
+                                        <li>SEO Optimized</li>
+                                        <li>Clean Code</li>
+                                </ul>
+                        </div>
 
-		<button class="follow">Follow Us
-		<a href="https://github.com/Karim-ABT-13" target="_blank" rel="noopener noreferrer">
-			<i class="fa-brands fa-github"></i>
-		</a>
+                        <div class="third">
+                                <i class="fa-solid fa-gem gem-icon">Premium Design</i>
+                                <h5 class="descrip">Aesthentic & Impactful</h5>
+                                <ul>
+                                        <li>UI/UX Focus</li>
+                                        <li>Creative Branding</li>
+                                        <li>User-centric</li>
+                                </ul>
+                        </div>
 
+                </div>
 
-		<a href="https://x.com/Zirlexxx" target="_blank" rel="noopener noreferrer">
-			<i class="fa-brands fa-x-twitter"></i>
-		</a>
+                <div class="follow">
+                        Follow Us
 
+                        <a href="https://github.com/Karim-ABT-13" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github"></i>
+                        </a>
 
-		<a href="https://www.instagram.com/zirl.ex/" target="_blank" rel="noopener noreferrer">
-			<i class="fa-brands fa-instagram"></i>
-		</a>
+                        <a href="https://x.com/Zirlexxx" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-x-twitter"></i>
+                        </a>
 
+                        <a href="https://www.instagram.com/zirl.ex/" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-instagram"></i>
+                        </a>
 
-		<a href="https://www.facebook.com/share/1CMdCWceQv/" target="_blank" rel="noopener noreferrer">
-			<i class="fa-brands fa-facebook"></i>
-		</a>
-		</button>
+                        <a href="https://www.facebook.com/share/1CMdCWceQv/" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-facebook"></i>
+                        </a>
+                </div>
 
-	</div>
+        </div>
 
 
-	<div id="services" class="service-page">
-		<h3 class="what-we-offer">WHAT WE OFFER</h3>
-		<h1 class="our-services">OUR SERVICES</h1>
-		<p class="what-we-do">
-			We provide modern digital solutions to help your businessgrow and stand out in the online world.
-		</p>
+        <div id="services" class="service-page">
 
-		<button class="whatsapp"><i class="fa-solid fa-arrow-right"></i> 
-			<a href="https://wa.me/213542705807" target="_blank">Let's Build Together!
-		</button>
+                <h3 class="what-we-offer">WHAT WE OFFER</h3>
 
+                <h1 class="our-services">OUR SERVICES</h1>
 
-		<div class="services-cards">
+                <p class="what-we-do">
+                        We provide modern digital solutions to help your businessgrow and stand out in the online world.
+                </p>
 
+                <a class="whatsapp" href="https://wa.me/213542705807" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-arrow-right"></i>
+                        Let's Build Together!
+                </a>
 
-			<div class="first-service-card">
-				<h2>Website Design</h2>
-				<p>Modern and professional websites that represent your brand perfectly.</p>
-				<button class="button-first-service"><i class="fa-solid fa-arrow-right"></i>Learn More</button>
-			</div>
+                <div class="services-cards">
 
-			<div class="second-service-card">
-				<h2>Responsive Development</h2>
-				<p>Pixel-perfect website that work flawlessly on all devices.</p>
-				<button class="button-second-service"><i class="fa-solid fa-arrow-right"></i>Learn More</button>
-			</div>
+                        <div class="first-service-card">
+                                <h2>Website Design</h2>
+                                <p>Modern and professional websites that represent your brand perfectly.</p>
+                                <button class="button-first-service" type="button">
+                                        <i class="fa-solid fa-arrow-right"></i>Learn More
+                                </button>
+                        </div>
 
-			<div class="third-service-card">
-				<h2>Landing Pages</h2>
-				<p>High-converting landing pages to turn visitors into customers.</p>
-				<button class="button-third-service"><i class="fa-solid fa-arrow-right"></i>Learn More</button>
-			</div>
+                        <div class="second-service-card">
+                                <h2>Responsive Development</h2>
+                                <p>Pixel-perfect website that work flawlessly on all devices.</p>
+                                <button class="button-second-service" type="button">
+                                        <i class="fa-solid fa-arrow-right"></i>Learn More
+                                </button>
+                        </div>
 
-			<div class="fourth-service-card">
-				<h2>Website Redisign</h2>
-				<p>Give your website a modern look and better performance.</p>
-				<button class="button-fourth-service"><i class="fa-solid fa-arrow-right"></i>Learn More</button>
-			</div>
+                        <div class="third-service-card">
+                                <h2>Landing Pages</h2>
+                                <p>High-converting landing pages to turn visitors into customers.</p>
+                                <button class="button-third-service" type="button">
+                                        <i class="fa-solid fa-arrow-right"></i>Learn More
+                                </button>
+                        </div>
 
+                        <div class="fourth-service-card">
+                                <h2>Website Redisign</h2>
+                                <p>Give your website a modern look and better performance.</p>
+                                <button class="button-fourth-service" type="button">
+                                        <i class="fa-solid fa-arrow-right"></i>Learn More
+                                </button>
+                        </div>
 
-		</div>
+                </div>
 
-	</div>
+        </div>
 
 
-	<div id="about" class="about-page">
-		<h3 class="get-to-know-us">GET TO KNOW US</h3>
-		<h1 class="who-h1">MORE THAN JUST A WEBSITE.</h1>
-		<p class="who-p">At Zirlex, we believe every business deserves a powerful digital presence. We create modern digital experiences that help brands grow, connect, and stand out.</p>
+        <div id="about" class="about-page">
 
-		<h2 class="who-we-are-h2">Who We Are</h2>
-		<p class="who-we-are-p">Zirlex is a digital web development studio focused on building modern, responsive, and professional websites for businesses that want to grow online.</p>
+                <h3 class="get-to-know-us">GET TO KNOW US</h3>
 
-		<button class="learn-more-about">Learn More<i class="fa-solid fa-arrow-right"></i></button>
-			
+                <h1 class="who-h1">MORE THAN JUST A WEBSITE.</h1>
 
-		<div class="cards-about">
+                <p class="who-p">
+                        At Zirlex, we believe every business deserves a powerful digital presence. We create modern digital experiences that help brands grow, connect, and stand out.
+                </p>
 
+                <h2 class="who-we-are-h2">Who We Are</h2>
 
-			<div class="first-card-about">
-				<h1 class="number1">1</h1>
-				<h2>Modern Design</h2>
-				<p>Clean and premium visual experiences.</p>
-			</div>
+                <p class="who-we-are-p">
+                        Zirlex is a digital web development studio focused on building modern, responsive, and professional websites for businesses that want to grow online.
+                </p>
 
-			<div class="second-card-about">
-				<h1 class="number2">2</h1>
-				<h2>Performance First</h2>
-				<p>Fast, responsive, and accessible websites.</p>
-			</div>
+                <button class="learn-more-about" type="button">
+                        Learn More <i class="fa-solid fa-arrow-right"></i>
+                </button>
 
-			<div class="third-card-about">
-				<h1 class="number3">3</h1>
-				<h2>Client Focused</h2>
-				<p>Solutions designed around business needs.</p>
-			</div>
+                <div class="cards-about">
 
+                        <div class="first-card-about">
+                                <h1 class="number1">1</h1>
+                                <h2>Modern Design</h2>
+                                <p>Clean and premium visual experiences.</p>
+                        </div>
 
-		</div>
+                        <div class="second-card-about">
+                                <h1 class="number2">2</h1>
+                                <h2>Performance First</h2>
+                                <p>Fast, responsive, and accessible websites.</p>
+                        </div>
 
-	</div>
+                        <div class="third-card-about">
+                                <h1 class="number3">3</h1>
+                                <h2>Client Focused</h2>
+                                <p>Solutions designed around business needs.</p>
+                        </div>
 
+                </div>
 
-	<div id="contact" class="contact-page">
-		<h3 class="get-in-touch-contact">GET IN TOUCH</h3>
-		<h1 class="h1-contact">CONTACT US.</h1>
-		<p class="p-contact">Have a project in mind? Let's talk. We'd love to hear from you and help you bring your ideas to life.</p>
+        </div>
 
-		<div class="contact-cards">
-			
-			<div class="first-contact-card">
-				<i class="fa-solid fa-envelope"></i>
-					<h2 class="first-contact-card-h2">Email Us</h2>
-					<p class="first-contact-card-p">zirlex.company@gmail.com</p>
-			</div>
 
-			<div class="second-contact-card">
-				<i class="fa-solid fa-location-dot"></i>
-					<h2 class="second-contact-card-h2">Our Location</h2>
-					<p class="second-contact-card-p">Tizi-ouzou, Algiers</p>
+        <div id="contact" class="contact-page">
 
-			</div>
+                <h3 class="get-in-touch-contact">GET IN TOUCH</h3>
 
-			<div class="third-contact-card">
-				<i class="fa-regular fa-clock"></i>
-					<h2 class="third-contact-card-h2">Business Hours</h2>
-					<p class="third-contact-card-p">All the time</p>
-				</i>
-			</div>
-		</div>
+                <h1 class="h1-contact">CONTACT US.</h1>
 
+                <p class="p-contact">
+                        Have a project in mind? Let's talk. We'd love to hear from you and help you bring your ideas to life.
+                </p>
 
+                <div class="contact-cards">
 
-		<h2 class="follow-me">Follow Me</h2>
+                        <div class="first-contact-card">
+                                <i class="fa-solid fa-envelope"></i>
+                                <h2 class="first-contact-card-h2">Email Us</h2>
+                                <p class="first-contact-card-p">zirlex.company@gmail.com</p>
+                        </div>
 
-		<div class="social-media-icons">
+                        <div class="second-contact-card">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <h2 class="second-contact-card-h2">Our Location</h2>
+                                <p class="second-contact-card-p">Tizi-ouzou, Algiers</p>
+                        </div>
 
-			<a class="github" href="https://github.com/Karim-ABT-13" target="_blank" rel="noopener noreferrer">
-				<i class="fa-brands fa-github github-icon"></i>
-			</a>
+                        <div class="third-contact-card">
+                                <i class="fa-regular fa-clock"></i>
+                                <h2 class="third-contact-card-h2">Business Hours</h2>
+                                <p class="third-contact-card-p">All the time</p>
+                        </div>
 
+                </div>
 
-			<a class="twitter" href="https://x.com/Zirlexxx" target="_blank" rel="noopener noreferrer">
-				<i class="fa-brands fa-x-twitter twitter-icon"></i>
-			</a>
 
+                <h2 class="follow-me">Follow Me</h2>
 
-			<a class="instagram" href="https://www.instagram.com/zirl.ex/" target="_blank" rel="noopener noreferrer">
-				<i class="fa-brands fa-instagram instagram-icon"></i>
-			</a>
+                <div class="social-media-icons">
 
+                        <a class="github" href="https://github.com/Karim-ABT-13" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github github-icon"></i>
+                        </a>
 
-			<a class="facbook" href="https://www.facebook.com/share/1CMdCWceQv/" target="_blank" rel="noopener noreferrer">
-				<i class="fa-brands fa-facebook facebook-icon"></i>
-			</a>
+                        <a class="twitter" href="https://x.com/Zirlexxx" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-x-twitter twitter-icon"></i>
+                        </a>
 
-		</div>
+                        <a class="instagram" href="https://www.instagram.com/zirl.ex/" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-instagram instagram-icon"></i>
+                        </a>
 
-		<div class="last-card">
-			<hr class="hr-last-page">
-			<img class="zirlex-image" src="images/zirlex.jpg">
+                        <a class="facbook" href="https://www.facebook.com/share/1CMdCWceQv/" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-facebook facebook-icon"></i>
+                        </a>
 
-			<h3 class="last-card-h3">Let's Build Something Great Together.</h3>
-			<p class="last-card-p">Your success is our priority.</p>
-		</div>
+                </div>
 
 
-		<div class="input-table">
+                <div class="last-card">
 
-			<h3 class="send-a-message-h3">Send a Message</h3>
-			<p class="send-a-message-p">Fill out the form below and I'll get back to your ass soon as possible.</p>
-			
-			<label>your name</label>
-			<input class="name"	type="text" placeholder="Enter your name">
+                        <hr class="hr-last-page">
 
-			<label>your email</label>
-			<input class="email" type="email" placeholder="Your Email">
+                        <img class="zirlex-image" src="images/zirlex.jpg" alt="Zirlex">
 
-			<label>sybject</label>
-			<input class="subject" type="text" placeholder="Subject">
+                        <h3 class="last-card-h3">Let's Build Something Great Together.</h3>
 
-			<label>your message</label>
-			<textarea placeholder="Your Message"></textarea>
+                        <p class="last-card-p">Your success is our priority.</p>
 
-			<button class="button-table-card">Send Message</button>
+                </div>
 
-		</div>
 
-	</div>
+                <div class="input-table">
+
+                        <h3 class="send-a-message-h3">Send a Message</h3>
+
+                        <p class="send-a-message-p">
+                                Fill out the form below and I'll get back to your ass soon as possible.
+                        </p>
+
+                        <label for="name">your name</label>
+                        <input id="name" class="name" type="text" placeholder="Enter your name">
+
+                        <label for="email">your email</label>
+                        <input id="email" class="email" type="email" placeholder="Your Email">
+
+                        <label for="subject">sybject</label>
+                        <input id="subject" class="subject" type="text" placeholder="Subject">
+
+                        <label for="message">your message</label>
+                        <textarea id="message" placeholder="Your Message"></textarea>
+
+                        <button class="button-table-card" type="button">Send Message</button>
+
+                </div>
+
+        </div>
 
 </body>
 </html>
