@@ -948,3 +948,725 @@ textarea {
 		max-width: 300px;
 	}
 }
+
+
+/* =========================================
+   ZIRLEX — RESPONSIVE SYSTEM
+   Original desktop layout preserved
+========================================= */
+
+@media screen and (max-width: 1024px) {
+
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+    .options ul {
+        position: sticky;
+        width: min(65%, 650px);
+        margin: 10px auto;
+        margin-top: -60px;
+        margin-left: auto;
+        gap: clamp(12px, 3vw, 30px);
+        justify-content: center;
+        padding: 10px 15px;
+        font-size: 16px;
+    }
+
+    .get-in-touch button {
+        margin-left: 0;
+        position: absolute;
+        right: 20px;
+        top: 30px;
+        transform: none;
+    }
+
+    .welcome-to-zirlex {
+        font-size: clamp(35px, 5vw, 55px);
+        letter-spacing: 8px;
+        text-align: center;
+        margin-left: 0;
+    }
+
+    .titel-h1 {
+        font-size: clamp(45px, 6vw, 60px);
+    }
+
+    .titel-h2 {
+        font-size: clamp(23px, 3vw, 30px);
+        letter-spacing: clamp(6px, 1.5vw, 15px);
+    }
+
+    .background {
+        width: 48%;
+        height: auto;
+        margin-left: 48%;
+        margin-top: -400px;
+    }
+
+    .icons {
+        margin-right: 0;
+        gap: 15px;
+        align-items: stretch;
+    }
+
+    .first,
+    .second,
+    .third {
+        flex: 1;
+        min-width: 0;
+        width: auto;
+        height: auto;
+        min-height: 180px;
+        padding: 10px;
+    }
+
+    .services-cards {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+        margin: 20px;
+    }
+
+    .first-service-card,
+    .second-service-card,
+    .third-service-card,
+    .fourth-service-card {
+        width: 100%;
+        min-width: 0;
+        padding: 10px;
+    }
+
+    .first-service-card h2,
+    .second-service-card h2,
+    .third-service-card h2,
+    .fourth-service-card h2 {
+        font-size: clamp(25px, 3.5vw, 42px);
+        margin: 25px 10px;
+    }
+
+    .first-service-card p,
+    .second-service-card p,
+    .third-service-card p,
+    .fourth-service-card p {
+        margin: 10px;
+        line-height: 1.6;
+    }
+
+    .who-h1 {
+        max-width: 90%;
+        width: auto;
+        font-size: clamp(38px, 5vw, 55px);
+    }
+
+    .cards-about {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .first-card-about,
+    .second-card-about,
+    .third-card-about {
+        width: auto;
+        min-width: 0;
+        padding: 10px;
+    }
+
+    .first-card-about h2,
+    .second-card-about h2,
+    .third-card-about h2 {
+        font-size: 20px;
+        margin-left: 80px;
+    }
+
+    .first-card-about p,
+    .second-card-about p,
+    .third-card-about p {
+        margin-left: 80px;
+        line-height: 1.5;
+    }
+
+    .input-table {
+        width: 50%;
+        margin-left: 47%;
+        margin-top: -70%;
+        padding: 15px;
+    }
+
+    .name,
+    .email,
+    .subject,
+    textarea {
+        box-sizing: border-box;
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .last-card {
+        width: calc(100% - 40px);
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media screen and (max-width: 768px) {
+
+    html {
+        scroll-snap-type: none;
+        scroll-behavior: smooth;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .first-page,
+    .home-page,
+    .service-page,
+    .about-page,
+    .contact-page {
+        min-height: auto;
+        padding-bottom: 55px;
+    }
+
+    /* NAVIGATION */
+
+    .logo {
+        width: 110px;
+        margin: 15px 0 0 -15px;
+    }
+
+    .company-name {
+        width: auto;
+        font-size: 16px;
+        margin: -58px 0 0 85px;
+        letter-spacing: 7px;
+    }
+
+    .options ul {
+        position: sticky;
+        top: 8px;
+        z-index: 1000;
+        width: calc(100% - 30px);
+        margin: 25px auto;
+        padding: 12px 5px;
+        gap: 0;
+        justify-content: space-around;
+        font-size: clamp(11px, 3vw, 14px);
+    }
+
+    .get-in-touch button {
+        display: block;
+        position: static;
+        margin: 15px auto;
+        transform: none;
+    }
+
+    /* HERO */
+
+    .welcome-to-zirlex {
+        font-size: clamp(25px, 7vw, 40px);
+        letter-spacing: 3px;
+        margin: 40px 10px 25px;
+        text-align: center;
+    }
+
+    .the-coding-img,
+    .zirlex3D-logo {
+        position: relative;
+        display: block;
+        height: auto;
+        margin: 25px auto;
+        left: auto;
+        top: auto;
+    }
+
+    .the-coding-img {
+        width: 78%;
+        max-width: 430px;
+    }
+
+    .zirlex3D-logo {
+        width: 55%;
+        max-width: 260px;
+    }
+
+    /* HOME */
+
+    .home-page {
+        position: relative;
+        padding-top: 20px;
+    }
+
+    .excellences ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 15px;
+        margin: 0;
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .titel-h1 {
+        font-size: clamp(38px, 11vw, 55px);
+        margin: 30px 10px 0;
+        padding: 10px;
+    }
+
+    .titel-h2 {
+        font-size: clamp(18px, 5vw, 24px);
+        letter-spacing: clamp(5px, 2vw, 9px);
+        margin: 0 10px;
+        padding: 10px;
+    }
+
+    .bio {
+        max-width: 90%;
+        margin: 10px 20px;
+        line-height: 1.7;
+    }
+
+    .hr-home-page {
+        width: 75%;
+        margin: 25px 20px;
+    }
+
+    .our-work button {
+        margin: 10px 20px;
+    }
+
+    .background {
+        position: absolute;
+        top: 180px;
+        right: 0;
+        width: 90%;
+        max-width: 450px;
+        height: auto;
+        margin: 0;
+        opacity: 0.22;
+        z-index: 0;
+    }
+
+    .icons {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin: 30px 15px;
+        padding: 0;
+    }
+
+    .first,
+    .second,
+    .third {
+        width: 100%;
+        min-width: 0;
+        min-height: 170px;
+        height: auto;
+        margin: 0;
+        padding: 12px;
+    }
+
+    .first h5,
+    .second h5,
+    .third h5 {
+        margin-left: 35px;
+    }
+
+    .follow {
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        gap: 10px;
+        width: calc(100% - 40px);
+        max-width: 350px;
+        margin: 25px auto;
+        padding: 12px;
+        box-sizing: border-box;
+    }
+
+    /* SERVICES */
+
+    .what-we-offer {
+        font-size: 12px;
+        letter-spacing: 5px;
+        padding-left: 15px;
+    }
+
+    .our-services {
+        max-width: 100%;
+        font-size: clamp(35px, 10vw, 50px);
+        margin: -15px 15px 0;
+    }
+
+    .what-we-do {
+        max-width: 90%;
+        margin: 10px 15px;
+        line-height: 1.7;
+    }
+
+    .whatsapp {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        margin: 15px;
+        padding: 10px 14px;
+    }
+
+    .services-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin: 20px 15px;
+    }
+
+    .first-service-card,
+    .second-service-card,
+    .third-service-card,
+    .fourth-service-card {
+        width: 100%;
+        min-width: 0;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .first-service-card h2,
+    .second-service-card h2,
+    .third-service-card h2,
+    .fourth-service-card h2 {
+        font-size: clamp(25px, 7vw, 36px);
+        margin: 20px 10px;
+    }
+
+    .first-service-card p,
+    .second-service-card p,
+    .third-service-card p,
+    .fourth-service-card p {
+        margin: 10px;
+        line-height: 1.6;
+    }
+
+    /* ABOUT */
+
+    .get-to-know-us {
+        font-size: 12px;
+        letter-spacing: 5px;
+        padding-left: 15px;
+        margin-top: 30px;
+    }
+
+    .who-h1 {
+        width: auto;
+        max-width: 95%;
+        font-size: clamp(29px, 8vw, 42px);
+        margin: 20px 15px;
+    }
+
+    .who-p,
+    .who-we-are-p {
+        max-width: 90%;
+        margin: 10px 15px;
+        line-height: 1.7;
+    }
+
+    .who-we-are-h2 {
+        font-size: 34px;
+        margin: 35px 15px 15px;
+    }
+
+    .learn-more-about {
+        margin: 15px;
+        padding: 9px 14px;
+    }
+
+    .cards-about {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin: 25px 15px;
+    }
+
+    .first-card-about,
+    .second-card-about,
+    .third-card-about {
+        width: 100%;
+        min-height: 155px;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .number1,
+    .number2,
+    .number3 {
+        font-size: 75px;
+        margin: 25px 10px;
+    }
+
+    .first-card-about h2,
+    .second-card-about h2,
+    .third-card-about h2 {
+        font-size: clamp(18px, 5vw, 22px);
+        margin: -85px 0 0 100px;
+    }
+
+    .first-card-about p,
+    .second-card-about p,
+    .third-card-about p {
+        max-width: 220px;
+        margin: 10px 0 0 100px;
+        line-height: 1.5;
+    }
+
+    /* CONTACT */
+
+    .get-in-touch-contact {
+        font-size: 12px;
+        letter-spacing: 5px;
+        margin: 30px 15px;
+    }
+
+    .h1-contact {
+        font-size: clamp(35px, 9vw, 45px);
+        margin: 10px 15px;
+    }
+
+    .p-contact {
+        max-width: 90%;
+        margin: 10px 15px;
+        line-height: 1.7;
+    }
+
+    .contact-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+        max-width: none;
+        margin: 25px 15px;
+        padding: 0;
+    }
+
+    .first-contact-card,
+    .second-contact-card,
+    .third-contact-card {
+        width: 100%;
+        min-height: 120px;
+        margin: 0;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .first-contact-card-h2,
+    .second-contact-card-h2,
+    .third-contact-card-h2 {
+        font-size: 22px;
+        margin: -65px 0 0 90px;
+    }
+
+    .first-contact-card-p,
+    .second-contact-card-p,
+    .third-contact-card-p {
+        font-size: 13px;
+        margin: 10px 0 0 90px;
+        overflow-wrap: anywhere;
+    }
+
+    .fa-envelope,
+    .fa-location-dot,
+    .fa-clock {
+        font-size: 35px;
+        margin: 30px 0 0 15px;
+    }
+
+    .follow-me {
+        font-size: 30px;
+        margin: 30px 15px;
+    }
+
+    .social-media-icons {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        margin: 0 15px 25px;
+    }
+
+    .github-icon,
+    .twitter-icon,
+    .instagram-icon,
+    .facebook-icon {
+        font-size: 27px;
+    }
+
+    /* LAST CARD */
+
+    .last-card {
+        width: calc(100% - 30px);
+        margin: 25px 15px;
+        padding: 15px;
+        box-sizing: border-box;
+        text-align: center;
+    }
+
+    .hr-last-page {
+        display: none;
+    }
+
+    .zirlex-image {
+        display: block;
+        width: 130px;
+        max-width: 70%;
+        margin: 0 auto;
+        padding: 0;
+    }
+
+    .last-card-h3 {
+        font-size: 20px;
+        margin: 15px 0;
+    }
+
+    .last-card-p {
+        margin: 10px 0;
+    }
+
+    /* CONTACT FORM */
+
+    .input-table {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        width: calc(100% - 30px);
+        margin: 25px 15px;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .send-a-message-h3 {
+        font-size: 25px;
+        margin: 10px 0;
+    }
+
+    .send-a-message-p {
+        margin: 0 0 15px;
+        line-height: 1.6;
+    }
+
+    .input-table label {
+        color: white;
+        margin: 5px 0 0;
+    }
+
+    .name,
+    .email,
+    .subject,
+    textarea {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        margin: 0;
+        padding: 12px;
+        font-family: Arial, sans-serif;
+    }
+
+    textarea {
+        min-height: 130px;
+        resize: vertical;
+    }
+
+    .button-table-card {
+        width: 100%;
+        margin: 10px 0 0;
+        box-sizing: border-box;
+    }
+}
+
+
+/* =========================================
+   SMALL PHONES
+========================================= */
+
+@media screen and (max-width: 380px) {
+
+    .options ul {
+        font-size: 10px;
+        padding: 10px 3px;
+    }
+
+    .company-name {
+        font-size: 13px;
+        letter-spacing: 5px;
+    }
+
+    .welcome-to-zirlex {
+        font-size: 24px;
+        letter-spacing: 2px;
+    }
+
+    .titel-h2 {
+        font-size: 17px;
+        letter-spacing: 4px;
+    }
+
+    .excellences ul {
+        gap: 8px;
+        letter-spacing: 1px;
+        font-size: 8px;
+    }
+
+    .first-card-about h2,
+    .second-card-about h2,
+    .third-card-about h2 {
+        font-size: 17px;
+        margin-left: 85px;
+    }
+
+    .first-card-about p,
+    .second-card-about p,
+    .third-card-about p {
+        margin-left: 85px;
+        font-size: 13px;
+    }
+
+    .first-contact-card-h2,
+    .second-contact-card-h2,
+    .third-contact-card-h2 {
+        font-size: 18px;
+        margin-left: 80px;
+    }
+
+    .first-contact-card-p,
+    .second-contact-card-p,
+    .third-contact-card-p {
+        margin-left: 80px;
+        font-size: 12px;
+    }
+}
+
+
+/* Reduce hover movement on touch devices */
+
+@media (hover: none) {
+
+    .first:hover,
+    .second:hover,
+    .third:hover,
+    .first-service-card:hover,
+    .second-service-card:hover,
+    .third-service-card:hover,
+    .fourth-service-card:hover {
+        transform: none;
+    }
+}
+
